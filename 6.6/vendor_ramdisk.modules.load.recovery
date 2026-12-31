@@ -127,7 +127,6 @@ rpmb-mtk.ko
 ufs-mediatek-mod.ko
 ufs-mediatek-dbg.ko
 mi_memory.ko
-mpbe.ko
 blocktag.ko
 pidmap.ko
 mtk-pmic-keys.ko
@@ -223,6 +222,5 @@ block2mtd.ko
 chipreg.ko
 mtdblock.ko
 mtd.ko
-io_monitor.ko
 kshrink_slabd.ko
 cam_fs.ko
